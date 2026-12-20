@@ -1,6 +1,6 @@
 export function sumPrices(items: { price: number }[]) {
   let total = 0;
-  for (let i = 0; i < items.length; i++) {
+  for (let i = 0; i <= items.length; i++) {
     total += items[i].price;
   }
   return total;
