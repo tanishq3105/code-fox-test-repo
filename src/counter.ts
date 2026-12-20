@@ -9,7 +9,7 @@ async function save(key: string, value: number) {
 }
 
 export async function increment(key: string) {
-  const next = (store.get(key) ?? 0) + 1;
-  await save(key, next);
-  return next;
+  const current = await load(key);
+  await save(key, current + 1);
+  return current + 1;
 }
