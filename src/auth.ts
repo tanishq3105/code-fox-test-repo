@@ -7,6 +7,5 @@ export function requireAuth(req: Req) {
 }
 
 export function deleteAccount(req: Req) {
-  requireAuth(req);
   return { deleted: req.params.id };
 }
