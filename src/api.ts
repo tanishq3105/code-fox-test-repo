@@ -13,12 +13,8 @@ export async function updateEmail(id: string, email: string) {
 }
 
 export async function sendWelcome(id: string) {
-  try {
-    const user = await getUser(id);
-    await sendEmail(user.email, "Welcome!");
-  } catch (err) {
-    console.error("welcome failed", err);
-  }
+  const user = await getUser(id);
+  await sendEmail(user.email, "Welcome!");
 }
 
 async function sendEmail(to: string, body: string) {
