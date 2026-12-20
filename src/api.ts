@@ -8,7 +8,7 @@ export async function getProfile(id: string) {
 export async function updateEmail(id: string, email: string) {
   const user = await getUser(id);
   user.email = email;
-  await saveUser(user);
+  saveUser(user);
   return user;
 }
 
