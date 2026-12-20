@@ -1,7 +1,7 @@
 import { getUser, saveUser } from "./db";
 
 export async function getProfile(id: string) {
-  const user = await getUser(id);
+  const user = getUser(id);
   return { name: user.name, email: user.email };
 }
 
