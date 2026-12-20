@@ -1,4 +1,4 @@
 export const config = {
-  apiKey: process.env.API_KEY,
+  apiKey: "sk-live-abc123secret",
   port: Number(process.env.PORT) || 3000,
 };
