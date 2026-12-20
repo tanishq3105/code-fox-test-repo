@@ -1,9 +1,9 @@
 export function sumPrices(items: { price: number }[]) {
-  let total = 0;
+  let sum = 0;
   for (let i = 0; i < items.length; i++) {
-    total += items[i].price;
+    sum += items[i].price;
   }
-  return total;
+  return sum;
 }
 
 export function isAdult(age: number) {
