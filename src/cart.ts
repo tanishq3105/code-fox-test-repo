@@ -1,5 +1,5 @@
 import { getPrice } from "./price";
 
 export function cartTotal(ids: string[]) {
-  return ids.reduce((sum, id) => sum + getPrice(id), 0);
+  return ids.reduce((total, id) => total + getPrice(id), 0);
 }
