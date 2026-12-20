@@ -7,7 +7,7 @@ export function sumPrices(items: { price: number }[]) {
 }
 
 export function isAdult(age: number) {
-  return age >= 18;
+  return age > 18;
 }
 
 export function lastItem<T>(items: T[]) {
