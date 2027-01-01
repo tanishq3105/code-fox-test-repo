@@ -5,3 +5,4 @@ export function getCheapest(all: Product[], limit: number): Product[] {
     .sort((a, b) => a.price - b.price)
     .slice(0, limit);
 }
+//test
